@@ -1,0 +1,8 @@
+[package]
+name = "test_backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+candle-core = { git = "https://github.com/huggingface/candle.git" }
+candle_rustwgpu_backend = { path = "../candle_rustwgpu_backend" }
